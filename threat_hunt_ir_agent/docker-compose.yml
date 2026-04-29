@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  threat-ir-agent:
+    build: .
+    container_name: threat-ir-agent
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
